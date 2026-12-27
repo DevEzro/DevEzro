@@ -39,8 +39,8 @@
 
 - 🖥️ IT Technician (**GM SMR**)
 - 👨‍💻 Developer (**GS DAM**)
-- 🎮 Videogames & Virtual Reality (**ESP DVRV**)
-- 🕵️‍♂️ Cybersecurity (**ESP CETIC**)
+- 🎮 Videogames & Virtual Reality (**MAST DVRV**)
+- 🕵️‍♂️ Cybersecurity (**MAST CETIC**)
 - 🌐 Network Administration (**GS ASIR**)
 
 ---
